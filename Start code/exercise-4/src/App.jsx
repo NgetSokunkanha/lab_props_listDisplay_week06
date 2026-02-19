@@ -12,6 +12,10 @@ function App() {
         <section className="places-category">
           <ul className="places">
             {/* For each place from AVAILABLE_PLACES, create a Place component */}
+            {AVAILABLE_PLACES.map((place) => (
+              <Place key={place.id} title={place.title} img={place.image.src} alt={place.image.alt} />
+            ))}
+            
           </ul>
         </section>
       </main>
